@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ayan Prakash — things I made</title>
+<meta name="description" content="Every website, app, game and competition Ayan Prakash has worked on, with a link to each one.">
+<meta name="theme-color" content="#f4f2ec">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%230b0b0b'/%3E%3Cpath d='M32 14a6 6 0 1 1 6 6c-3 0-6 2-6 5v2L12 44h40L32 27' fill='none' stroke='%23f7a823' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,400;0,500;0,600;0,800;0,900;1,800&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#websites">Skip to the projects</a>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero wrap">
+    <div class="hero-left">
+      <h1 class="mega" aria-label="Things I made">
+        <span class="l1" data-enter>things</span>
+        <span class="l2" data-enter>i made</span>
+      </h1>
+      <p class="lede" data-enter>Everything I've made that's on my GitHub, in one place. Click anything to go to it.</p>
+    </div>
+
+    <div class="hero-right" data-enter>
+      <div class="panel">
+        <p class="sig" aria-hidden="true">Ayan</p>
+        <figure class="me-frame"><img class="me" src="img/me.png" alt="Ayan Prakash"></figure>
+      </div>
+      <a class="globe" id="globe" href="#" target="_blank" rel="noopener" aria-label="My GitHub">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2c3 3 4.5 6.5 4.5 10S15 19 12 22M12 2C9 5 7.5 8.5 7.5 12S9 19 12 22M4.5 6.5h15M4.5 17.5h15"/></svg>
+      </a>
+      <div class="dock">
+        <a class="thumb" href="https://github.com/Ayanprakash35/OpenLyrics" target="_blank" rel="noopener" aria-label="OpenLyrics on GitHub"><img src="img/thumb-openlyrics.jpg" alt=""></a>
+        <a class="thumb thumb-glow" href="https://github.com/Ayanprakash35/Open-glow" target="_blank" rel="noopener" aria-label="Open Glow on GitHub"><span aria-hidden="true"></span></a>
+        <a class="go" href="#websites" aria-label="Go to the projects">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WEBSITES: the rack -->
+  <section class="websites" id="websites" aria-labelledby="websites-h">
+    <div class="wrap sec-head">
+      <h2 id="websites-h" class="big">projects</h2>
+      <div class="sec-tools">
+        <p class="hint"><span class="drag-ico" aria-hidden="true">⟲</span> Drag the rail to spin it</p>
+        <div class="arrows">
+          <button class="round" id="prev" aria-label="Previous project"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <button class="round" id="next" aria-label="Next project"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
+      </div>
+    </div>
+
+    <div class="stage" id="stage" tabindex="0" aria-roledescription="rotating rack" aria-label="Projects rack. Use left and right arrow keys to spin, Enter to open.">
+      <div class="rack" id="rack">
+        <div class="rail" aria-hidden="true"></div>
+        <div class="spoke s1" aria-hidden="true"></div>
+        <div class="spoke s2" aria-hidden="true"></div>
+      </div>
+      <div class="floor-shadow" aria-hidden="true"></div>
+    </div>
+
+    <div class="wrap now" aria-live="polite">
+      <p class="now-count"><span id="now-i">01</span> / <span id="now-n">08</span></p>
+      <div class="now-text">
+        <h3 id="now-name"></h3>
+        <p class="now-blurb" id="now-blurb"></p>
+      </div>
+      <a class="btn" id="now-go" href="#" target="_blank" rel="noopener">Visit the site <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      <p class="btn btn-off" id="now-off" hidden>Not online yet</p>
+    </div>
+  </section>
+
+  <!-- COMPETITIONS -->
+  <section class="list-sec wrap" id="competitions" aria-labelledby="comps-h">
+    <h2 id="comps-h" class="big">competitions</h2>
+    <ol class="rows" id="comp-list"></ol>
+  </section>
+
+</main>
+
+<footer class="foot wrap">
+  <p>Ayan Prakash, 2026</p>
+  <a href="#" id="foot-gh" class="ul" target="_blank" rel="noopener">GitHub</a>
+  <a href="#top" class="ul">Back to the top ↑</a>
+</footer>
+
+<script src="data.js"></script>
+<script src="live.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
